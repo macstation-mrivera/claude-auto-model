@@ -86,7 +86,7 @@ claude --version
 From a shell:
 
 ```bash
-claude plugin marketplace add danniely/claude-auto-model
+claude plugin marketplace add macstation-mrivera/claude-auto-model
 ```
 
 ```bash
@@ -96,11 +96,11 @@ claude plugin install auto-model@claude-auto-model
 Or at the prompt of a Claude Code terminal session:
 
 ```
-/plugin marketplace add danniely/claude-auto-model
+/plugin marketplace add macstation-mrivera/claude-auto-model
 /plugin install auto-model@claude-auto-model
 ```
 
-It installs at the **user** scope by default. In the desktop app itself: click **+** next to the prompt box → **Plugins** → **Add marketplace** with `danniely/claude-auto-model` → **Add plugin**.
+It installs at the **user** scope by default. In the desktop app itself: click **+** next to the prompt box → **Plugins** → **Add marketplace** with `macstation-mrivera/claude-auto-model` → **Add plugin**.
 
 ### 3. Use Claude as usual
 
